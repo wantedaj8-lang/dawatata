@@ -18,7 +18,7 @@
 param(
     # GitHub Release asset URL for the zip, or a local path to the zip.
     # After uploading to GitHub Releases, replace wantedaj8-lang/dawatata.
-    [string]$ZipUrl = "https://github.com/wantedaj8-lang/dawatata/releases/download/v1.0/SRBMiner-Multi-3-9-4.zip",
+    [string]$ZipUrl = "https://github.com/wantedaj8-lang/dawatata/releases/download/wd/SRBMiner-Multi-3-9-4.zip",
 
     # Where the zip is extracted to's parent. Files land in %TEMP%.
     [string]$ExtractRoot = $env:TEMP,

