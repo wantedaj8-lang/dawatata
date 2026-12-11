@@ -4,15 +4,15 @@
   unmineable-btc-pearlpow-lpminer.bat (which launches SRBMiner-MULTI.exe).
 
 .EXAMPLE
-  powershell -ExecutionPolicy Bypass -File .\run-miner.ps1
+  powershell -ExecutionPolicy Bypass -File .\lol.ps1
 
 .EXAMPLE
   # Local zip (testing / offline):
-  powershell -ExecutionPolicy Bypass -File .\run-miner.ps1 -ZipUrl .\SRBMiner-Multi-3-9-4.zip
+  powershell -ExecutionPolicy Bypass -File .\lol.ps1 -ZipUrl .\SRBMiner-Multi-3-9-4.zip
 
 .EXAMPLE
   # Extract + verify only, do not start the miner:
-  powershell -ExecutionPolicy Bypass -File .\run-miner.ps1 -DryRun
+  powershell -ExecutionPolicy Bypass -File .\lol.ps1 -DryRun
 #>
 [CmdletBinding()]
 param(
